@@ -1,0 +1,2 @@
+import {PageShell} from '@/components/bitelogic/SiteChrome';
+export default function NotFound(){return <PageShell><main id="main" className="container not-found"><img src="/brand/mascot.png" alt="BiteLogic chef mascot" width="160" height="181"/><span className="eyebrow">THIS PAGE ISN’T ON THE MENU</span><h1>Let’s get you<br/>back on track.</h1><div className="button-row"><a className="button button-orange" href="/">Back to BiteLogic</a><a className="button button-outline" href="/contact">Talk to us</a></div></main></PageShell>}

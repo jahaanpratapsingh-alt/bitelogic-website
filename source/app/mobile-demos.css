@@ -1,0 +1,107 @@
+/* Mobile examples keep the visual compositions, with controls at a usable size. */
+.mobile-demo-launcher{display:none}
+.order-example-dialog{width:min(720px,calc(100% - 24px));max-width:none;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);margin:auto;padding:0;border:1px solid #d4bda8;border-radius:14px;background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain;box-shadow:0 24px 100px #210d0459}
+.order-example-dialog::backdrop{background:#281409b8;backdrop-filter:blur(5px)}
+.order-example-heading{position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 18px 15px;background:var(--paper);border-bottom:1px solid #e5d3c1}
+.order-example-heading .eyebrow{font-size:.625rem;margin-bottom:7px}
+.order-example-heading h2{font-size:1.4rem;line-height:1.2;letter-spacing:-.035em}
+.order-example-close{display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;padding:0;border:1px solid #d5c0ad;border-radius:50%;background:transparent}
+.order-example-close:hover{background:#ffe5cf}
+.order-example-intro{padding:16px 18px 0;font-size:1rem;line-height:1.6}
+.expanded-pos-example{padding:17px 13px 0}
+.expanded-pos-example .pos-screen{border:1px solid #dfc9b5}
+.order-example-note{padding:18px;font-size:.8125rem;line-height:1.6;color:var(--muted)}
+
+@media(max-width:680px),(pointer:coarse){
+  .hero-stage{height:460px;margin-bottom:82px}
+  .hero-tablet,.hero-phone{pointer-events:none}
+  .hero-stage-caption{bottom:-12px;font-size:.75rem;line-height:1.5;padding:0 7px}
+  .mobile-demo-launcher{display:inline-flex;position:absolute;left:50%;bottom:-70px;translate:-50% 0;z-index:8;min-height:46px;padding:11px 20px;font-size:.875rem;background:var(--paper);white-space:nowrap}
+
+  /* Full-size POS controls, used in the hero example and the dedicated POS page. */
+  :is(.standalone-pos,.expanded-pos-example) .pos-screen{border-width:1px;font-size:1rem;border-radius:9px}
+  :is(.standalone-pos,.expanded-pos-example) .demo-topbar{height:auto;min-height:60px;padding:12px;gap:12px}
+  :is(.standalone-pos,.expanded-pos-example) .demo-wordmark{font-size:1.05rem;flex-shrink:0}
+  :is(.standalone-pos,.expanded-pos-example) .demo-location{font-size:.8125rem;line-height:1.4;min-width:0;flex:1}
+  :is(.standalone-pos,.expanded-pos-example) .avatar-tiny{display:none}
+  :is(.standalone-pos,.expanded-pos-example) .pos-body{display:block;min-height:0}
+  :is(.standalone-pos,.expanded-pos-example) .pos-sidebar{display:none}
+  :is(.standalone-pos,.expanded-pos-example) .pos-menu{padding:20px 14px}
+  :is(.standalone-pos,.expanded-pos-example) .micro-label{font-size:.6875rem}
+  :is(.standalone-pos,.expanded-pos-example) .demo-heading h3{font-size:1.2rem;line-height:1.3}
+  :is(.standalone-pos,.expanded-pos-example) .demo-heading>svg{width:24px;height:24px;flex-shrink:0}
+  :is(.standalone-pos,.expanded-pos-example) .demo-search,
+  :is(.standalone-pos,.expanded-pos-example) .demo-tabs{display:none}
+  :is(.standalone-pos,.expanded-pos-example) .menu-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px}
+  :is(.standalone-pos,.expanded-pos-example) .menu-item{min-height:112px;padding:0 0 4px}
+  :is(.standalone-pos,.expanded-pos-example) .menu-food{height:74px}
+  :is(.standalone-pos,.expanded-pos-example) .menu-food>svg{width:32px;height:32px}
+  :is(.standalone-pos,.expanded-pos-example) .tiny-add{right:5px;bottom:5px;padding:3px}
+  :is(.standalone-pos,.expanded-pos-example) .tiny-add svg{width:13px;height:13px}
+  :is(.standalone-pos,.expanded-pos-example) .menu-item>strong{font-size:.875rem;line-height:1.35;margin-top:9px;overflow-wrap:anywhere}
+  :is(.standalone-pos,.expanded-pos-example) .menu-item>span{font-size:.875rem;margin-top:5px}
+  :is(.standalone-pos,.expanded-pos-example) .demo-hint{font-size:.75rem;margin-top:16px}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-panel{border-left:0;border-top:1px solid #e2cebb;padding:20px 16px}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-title{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-title strong{font-size:1rem}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-title>span{font-size:.8125rem;margin:0}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-items{margin-top:20px}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-item{font-size:1rem;line-height:1.4;gap:12px;margin-bottom:22px}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-item>strong{font-size:1rem;white-space:nowrap}
+  :is(.standalone-pos,.expanded-pos-example) .qty-stepper{gap:12px;margin-top:8px}
+  :is(.standalone-pos,.expanded-pos-example) .qty-stepper button{width:44px;height:44px;min-width:44px;min-height:44px;border-radius:5px}
+  :is(.standalone-pos,.expanded-pos-example) .qty-stepper button svg{width:16px;height:16px}
+  :is(.standalone-pos,.expanded-pos-example) .qty-stepper span{font-size:1rem;min-width:15px;text-align:center}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-total{font-size:1rem;padding-top:17px}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-total strong{font-size:1.25rem}
+  :is(.standalone-pos,.expanded-pos-example) .demo-send{min-height:48px;padding:12px;gap:9px;font-size:.9375rem;margin-top:18px}
+  :is(.standalone-pos,.expanded-pos-example) .demo-send svg{width:20px;height:20px}
+  :is(.standalone-pos,.expanded-pos-example) .receipt-caption{font-size:.75rem;margin-top:12px}
+  .standalone-pos>.demo-disclaimer{font-size:.75rem;line-height:1.6}
+
+  /* QR ordering keeps a readable phone, rather than squeezing two devices together. */
+  .qr-demo{flex-direction:column;gap:20px;min-height:0;padding:20px 12px}
+  .qr-demo:before{inset:45px 0 0;border-radius:140px 140px 15px 15px}
+  .qr-demo .qr-plaque{width:min(310px,100%);display:grid;grid-template-columns:58px 1fr;gap:4px 12px;padding:16px;transform:none;text-align:left;box-shadow:3px 5px 0 #cf9b7130}
+  .qr-demo .qr-plaque>svg:first-child{width:56px;height:56px;grid-row:1/3}
+  .qr-demo .qr-plaque strong{font-size:1rem;line-height:1.3;margin:0}
+  .qr-demo .qr-plaque>span{font-size:.75rem;margin:0}
+  .qr-demo .qr-plaque>svg:last-child{display:none}
+  .qr-demo>.phone-frame{width:min(310px,100%);border-width:6px;transform:none;border-radius:29px}
+  .qr-demo .phone-status{font-size:.6875rem;padding-inline:14px}
+  .qr-demo .phone-content{padding:12px 18px 18px}
+  .qr-demo .phone-brand{font-size:.75rem;margin-bottom:16px}
+  .qr-demo .phone-content>.micro-label{font-size:.625rem}
+  .qr-demo .phone-content>h3{font-size:2rem;margin-top:9px}
+  .qr-demo .phone-coffee-art{height:105px;margin-top:15px}
+  .qr-demo .phone-coffee-art>span{font-size:.875rem}
+  .qr-demo .phone-menu-title{font-size:1rem;margin-top:20px;gap:10px}
+  .qr-demo .phone-menu-title>span{font-size:.8125rem}
+  .qr-demo .phone-menu-row{padding:14px 0;gap:12px}
+  .qr-demo .phone-menu-row>div{min-width:0}
+  .qr-demo .phone-menu-row strong{font-size:1rem;line-height:1.35}
+  .qr-demo .phone-menu-row span{font-size:.875rem;margin-top:4px}
+  .qr-demo .phone-menu-row button{width:44px;height:44px;min-width:44px;min-height:44px;padding:11px;flex-shrink:0}
+  .qr-demo .phone-menu-row button svg{width:19px;height:19px}
+  .qr-demo .phone-cart{min-height:48px;font-size:.875rem;line-height:1.4;padding:12px;gap:8px;margin-top:17px}
+  .qr-demo .phone-cart svg{width:18px;height:18px;flex-shrink:0}
+  .qr-demo .phone-note{font-size:.75rem;margin-top:12px}
+
+  /* Detail-page controls remain usable with a finger and a keyboard. */
+  .data-demo .demo-heading{flex-wrap:wrap;align-items:flex-start}
+  .demo-action{min-height:46px;font-size:.875rem;padding:12px 16px;line-height:1.45}
+  .demo-switch button{min-height:44px;min-width:58px;font-size:.875rem;padding:9px 12px}
+  .role-tabs button{min-height:44px;font-size:.875rem;padding:10px 8px}
+  .permission-row{font-size:1rem;gap:14px}
+  .kitchen-column{padding:12px 7px}
+  .kitchen-column>strong{font-size:.8125rem;line-height:1.3}
+  .kitchen-ticket{padding:12px 7px}
+  .kitchen-ticket h4{font-size:.875rem;line-height:1.35;overflow-wrap:anywhere}
+  .kitchen-ticket p{font-size:.8125rem;line-height:1.5}
+  .kitchen-ticket>span{font-size:.625rem}
+  .business-panel:focus-visible{outline:3px solid #b94700;outline-offset:6px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .order-example-dialog::backdrop{backdrop-filter:none}
+}

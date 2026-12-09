@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:I[2135,["980","static/chunks/980-7689e5d323a19ccb.js","413","static/chunks/413-508bdc58d745a5bb.js","959","static/chunks/959-65037d0af07f2e38.js","935","static/chunks/935-f0342a473825b491.js","974","static/chunks/app/page-05b30c944e765511.js"],"PageShell"]
+3:I[4373,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[4373,[],"ViewportBoundary"]
+9:I[4373,[],"MetadataBoundary"]
+a:I[8640,[],"IconMark"]
+c:I[6776,[],""]
+d:I[6526,[],""]
+10:I[7413,["413","static/chunks/413-508bdc58d745a5bb.js","177","static/chunks/app/layout-2cffd1a9d81b2958.js"],"ServiceSelectionProvider"]
+11:I[3794,["413","static/chunks/413-508bdc58d745a5bb.js","177","static/chunks/app/layout-2cffd1a9d81b2958.js"],"default"]
+12:I[5638,["413","static/chunks/413-508bdc58d745a5bb.js","177","static/chunks/app/layout-2cffd1a9d81b2958.js"],"default"]
+:HL["/brand/mascot.png","image"]
+:HL["/_next/static/css/07a8a055d432a46d.css","style"]
+7:X
+f:X
+f:C
+0:{"buildId":"WysXDdBSH8hupULWJQP4l","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"children":["$","main",null,{"id":"main","className":"container not-found","children":[["$","img",null,{"src":"/brand/mascot.png","alt":"BiteLogic chef mascot","width":"160","height":"181"}],["$","span",null,{"className":"eyebrow","children":"THIS PAGE ISN’T ON THE MENU"}],["$","h1",null,{"children":["Let’s get you",["$","br",null,{}],"back on track."]}],["$","div",null,{"className":"button-row","children":[["$","a",null,{"className":"button button-orange","href":"/","children":"Back to BiteLogic"}],["$","a",null,{"className":"button button-outline","href":"/contact","children":"Talk to us"}]]}]]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BiteLogic — Your restaurant. Sorted."}],["$","meta","1",{"name":"description","content":"Restaurant management, marketing and hands-on support. Explore POS, QR ordering, kitchen workflows, inventory, loyalty, websites and WhatsApp marketing."}],["$","meta","2",{"property":"og:title","content":"BiteLogic — Your restaurant. Sorted."}],["$","meta","3",{"property":"og:description","content":"Manage orders. Bring customers back. Simple tools for ordering, billing, stock and customer rewards, with setup and ongoing support."}],["$","meta","4",{"property":"og:type","content":"website"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"BiteLogic — Your restaurant. Sorted."}],["$","meta","7",{"name":"twitter:description","content":"Manage orders. Bring customers back. Simple tools for ordering, billing, stock and customer rewards, with setup and ongoing support."}],["$","link","8",{"rel":"shortcut icon","href":"/brand/mascot.png"}],["$","link","9",{"rel":"icon","href":"/brand/mascot.png"}],["$","$La","10",{}]]}]}]}],null]}],"isPartial":"$@b","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@e","staleTime":"$7","varyParams":"$f"},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/07a8a055d432a46d.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L10",null,{"children":[["$","$L11",null,{}],["$","$L12",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","$L2",null,{"children":["$","main",null,{"id":"main","className":"container not-found","children":[["$","img",null,{"src":"/brand/mascot.png","alt":"BiteLogic chef mascot","width":"160","height":"181"}],["$","span",null,{"className":"eyebrow","children":"THIS PAGE ISN’T ON THE MENU"}],["$","h1",null,{"children":["Let’s get you",["$","br",null,{}],"back on track."]}],["$","div",null,{"className":"button-row","children":[["$","a",null,{"className":"button button-orange","href":"/","children":"Back to BiteLogic"}],["$","a",null,{"className":"button button-outline","href":"/contact","children":"Talk to us"}]]}]]}]}],[]]}]]}]}]}]]}],"isPartial":"$@13","staleTime":"$7","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+5:null
+7:300
+15:true
+7:C
+14:0
+b:"$undefined"
+e:"$undefined"
+13:"$undefined"
+6:"$undefined"

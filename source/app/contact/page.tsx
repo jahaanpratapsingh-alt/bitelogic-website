@@ -1,0 +1,8 @@
+import WebsiteOffer from '@/components/bitelogic/WebsiteOffer';
+import WhatsAppEnquiryLink from '@/components/bitelogic/WhatsAppEnquiryLink';
+import {PageShell} from '@/components/bitelogic/SiteChrome';
+import LeadForm from '@/components/bitelogic/LeadForm';
+import {Check,Headphones,Phone,MessageCircle} from 'lucide-react';
+import {site,whatsappLink} from '@/lib/site';
+export const metadata={title:'Let’s Find Your Setup',description:'Tell BiteLogic what your restaurant, café or food counter needs. Start a direct WhatsApp conversation about management, marketing and support.'};
+export default function Page(){return <PageShell><main id="main"><section className="container contact-layout"><div className="contact-copy" data-reveal data-motion="slide"><span className="eyebrow">YOUR NEXT STEP STARTS HERE</span><h1>Big rush?<br/>Bigger plans?<br/><span className="orange-text">Let’s talk.</span></h1><p>Tell us a little about your business. We’ll help you figure out the right place to start.</p><WebsiteOffer compact/><ul className="check-list"><li><Check size={18}/>Management, marketing or both</li><li><Check size={18}/>A setup around your needs</li><li><Check size={18}/>Support from real people</li></ul><div className="contact-direct"><span>Prefer to reach us directly?</span><a href={`tel:${site.phoneRaw}`}><Phone size={18}/>{site.phone}</a><WhatsAppEnquiryLink  target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>Chat on WhatsApp</WhatsAppEnquiryLink></div></div><div className="contact-form-wrap"><LeadForm/><div className="contact-support"><Headphones size={20}/><span>Already a customer? <a href="/support">Get support here.</a></span></div></div></section></main></PageShell>}

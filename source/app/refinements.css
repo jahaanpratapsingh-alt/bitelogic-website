@@ -1,0 +1,16 @@
+/* Final responsive typography and restrained interaction refinements. */
+.hero-copy{container-type:inline-size}
+.hero h1{font-size:clamp(2rem,12.5cqw,4.8rem);letter-spacing:-.055em;line-height:1.1;white-space:normal}
+.hero-title-line{width:100%;padding-bottom:.15em;margin-bottom:-.15em}
+.hero-title-line>span{white-space:nowrap;max-width:100%}
+.hero-copy .hero-subcopy{max-width:460px}
+.hero-copy>p:first-of-type{max-width:540px;font-size:1.14rem;line-height:1.65}
+.service-select-button:hover{transform:translateY(-1px)}
+.service-select-button.is-selected:hover{transform:translateY(-1px)}
+.offering-card:hover{transform:translateY(-2px)}
+@media(min-width:901px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}.hero-stage{isolation:isolate}.hero-tablet{left:10px}.hero-copy{max-width:none}.hero-copy .button-row{gap:12px}}
+@media(min-width:681px){.hero-phone{top:auto;bottom:38px;right:16px}.hero-stage-caption{bottom:-20px}.hero-stage{margin-bottom:40px}}
+@media(min-width:901px) and (max-width:1150px){.hero{gap:28px}.hero-copy>p:first-of-type{font-size:1.02rem}.hero-copy .hero-subcopy{font-size:.9375rem}.hero-copy .button{padding-inline:20px}}
+@media(max-width:900px){.hero h1{font-size:clamp(2rem,12.5cqw,4.8rem)}.hero-copy>p:first-of-type{margin-inline:auto}.hero-copy .hero-subcopy{max-width:500px}}
+@media(max-width:680px){.hero-copy>p:first-of-type{font-size:1rem;line-height:1.7}.hero-copy .hero-subcopy{font-size:.9375rem}.hero-title-line{padding-bottom:.17em;margin-bottom:-.17em}.hero-reassurance{font-size:.75rem}.solution-path>p{min-height:0}.service-select-button{touch-action:manipulation}}
+@media(prefers-reduced-motion:reduce){.service-select-button:hover,.offering-card:hover{transform:none}}
